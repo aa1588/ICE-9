@@ -1,0 +1,119 @@
+/* ===== Soft Beige Neutral Theme ===== */
+:root {
+  --bg: #f4f1ea;              /* soft beige */
+  --surface: #ffffff;         /* white cards */
+  --surface-alt: #faf6ef;     /* lighter beige */
+  --border: #ddd4c5;          /* warm border */
+  --ink: #3a3a3a;             /* dark gray text */
+  --muted: #6f6b63;           /* warm muted text */
+  --accent: #b08968;          /* warm brown accent */
+  --accent-hover: #a1704e;
+
+  --radius: 12px;
+  --maxw: 1100px;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+/* HEADER */
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* NAV */
+nav {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 0.95rem;
+  transition: background 0.15s, color 0.15s, border 0.15s;
+}
+
+nav a:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* MAIN */
+main {
+  max-width: var(--maxw);
+  margin: 26px auto;
+  padding: 0 16px;
+}
+
+/* PANELS / CARDS */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 22px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+/* IMAGES */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-top: 10px;
+}
+
+/* TEXT */
+p {
+  color: var(--muted);
+}
+
+ul {
+  margin-top: 8px;
+  margin-left: 20px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 40px;
+  padding: 16px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}

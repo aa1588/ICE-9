@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bubble Scatter — Order Value vs Satisfaction</title>
+    <style>
+      :root {
+        --bg: #f9fafb;
+        --ink: #111827;
+        --muted: #6b7280;
+        --border: #e5e7eb;
+        --accent: #2563eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial,
+          sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      header {
+        background: #fff;
+        border-bottom: 1px solid var(--border);
+        padding: 12px 16px;
+        position: sticky;
+        top: 0;
+      }
+      nav a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      main {
+        max-width: 1100px;
+        margin: 20px auto;
+        padding: 0 16px;
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+      p {
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav><a href="index.html">← Home</a></nav>
+    </header>
+
+    <main>
+      <div class="panel">
+        <h2>Original Bubble Chart</h2>
+        <img
+          src="/assets/1_2_color_size_encoding.png"
+          alt="Bubble chart AOV vs Satisfaction (original)"
+        />
+        <p>
+          This chart plots average order value on the x-axis and customer
+          satisfaction on the y-axis. Bubble size shows revenue. We can see
+          different regions spread across value and satisfaction.
+        </p>
+      </div>
+
+      <div class="panel">
+        <h2>Optimized Bubble Chart</h2>
+        <img
+          src="assets/1_3_optimized_graph.png"
+          alt="Optimized bubble chart with average lines"
+        />
+        <p>
+          The improved version uses clearer colors, larger bubbles, and average
+          reference lines. It is easy to read the four quadrants: premium (high
+          value & high satisfaction) and areas that need attention (low both).
+          Asia Pacific has the biggest bubbles.
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stacked Area — Revenue Over Time</title>
+    <style>
+      :root {
+        --bg: #f9fafb;
+        --ink: #111827;
+        --muted: #6b7280;
+        --border: #e5e7eb;
+        --accent: #2563eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial,
+          sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      header {
+        background: #fff;
+        border-bottom: 1px solid var(--border);
+        padding: 12px 16px;
+        position: sticky;
+        top: 0;
+      }
+      nav a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      main {
+        max-width: 1100px;
+        margin: 20px auto;
+        padding: 0 16px;
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+      p {
+        color: var(--muted);
+      }
+      ul {
+        margin: 0.5rem 0 0 1rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav><a href="index.html">← Home</a></nav>
+    </header>
+
+    <main>
+      <div class="panel">
+        <h2>Stacked Area Chart</h2>
+        <img
+          src="assets/3_1_stacked_area.png"
+          alt="Stacked area chart for category revenue over time"
+        />
+        <p>
+          The total height shows market size growing fast, with a big step
+          during 2020–2021. Electronics keeps the largest share. All categories
+          rise together, which means a diversified and healthy portfolio.
+        </p>
+        <ul>
+          <li>Clear Q4 peaks suggest seasonal shopping.</li>
+          <li>Post-pandemic levels stay high, creating a new baseline.</li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>

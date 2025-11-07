@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grouped & Stacked Bar Charts</title>
+    <style>
+      :root {
+        --bg: #f9fafb;
+        --ink: #111827;
+        --muted: #6b7280;
+        --border: #e5e7eb;
+        --accent: #2563eb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial,
+          sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      header {
+        background: #fff;
+        border-bottom: 1px solid var(--border);
+        padding: 12px 16px;
+        position: sticky;
+        top: 0;
+      }
+      nav a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      main {
+        max-width: 1200px;
+        margin: 20px auto;
+        padding: 0 16px;
+      }
+      .panel {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+      p {
+        color: var(--muted);
+      }
+      ul {
+        margin: 0.5rem 0 0 1rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav><a href="index.html">← Home</a></nav>
+    </header>
+
+    <main>
+      <div class="panel">
+        <h2>Grouped vs Stacked Bars</h2>
+        <img
+          src="assets/2_1_stacked_grouped_bar.png"
+          alt="Grouped and stacked bar charts by region and category"
+        />
+        <p>
+          Grouped bars compare categories inside each region. Electronics leads
+          in many places, while Fashion is strong in Europe and North America.
+          Stacked bars show total market size by region and the product mix
+          inside each bar.
+        </p>
+        <ul>
+          <li>Asia Pacific looks largest overall.</li>
+          <li>
+            Balanced stacks mean diversified revenue; heavy single-color stacks
+            show risk.
+          </li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>
